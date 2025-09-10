@@ -1,9 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Barriecito&family=Bitcount+Prop+Single:wght@100..900&family=DM+Serif+Display:ital@0;1&family=Instrument+Serif:ital@0;1&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Michroma&family=Poiret+One&family=Rubik+Bubbles&family=Rubik+Glitch&display=swap');
 *{margin: 0; padding: 0; box-sizing: border-box;}
 
-a{color: #ddd; font-family: "Abril Fatface", serif;}
+a{color: #ADFF2F; font-family: "Abril Fatface", serif;}
 .theme{color: #ADFF2F; font-family: "DM Serif Display", serif;}
-.name{color:#fff; font-family: "Bitcount Prop Single", system-ui;}
+.name{color: #ADFF2F; font-family: "Bitcount Prop Single", system-ui;}
 
 section {
   width: 100%;
@@ -74,11 +74,11 @@ section video {
 }
 .Go{
     border: none;
-    background: #fff;
+    background: #0077FF;
     border-radius: 50px;
     width: 120px;
     height: 60px;
-    color: #5E1EEA;
+    color: #fff;
     font-size: 30px;
     text-align: center;
     line-height: 210%;
